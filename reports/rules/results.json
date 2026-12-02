@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.026403
+    "mean_latency_s": 0.02269
   },
   "gate_result": {
     "decision": "no-go",
@@ -260,7 +260,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0809,
+          "latency_s": 0.0777,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -360,7 +360,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0701,
+          "latency_s": 0.0573,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -460,7 +460,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0699,
+          "latency_s": 0.0599,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -567,7 +567,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0661,
+          "latency_s": 0.0579,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -673,7 +673,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0681,
+          "latency_s": 0.0569,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -779,7 +779,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0687,
+          "latency_s": 0.0562,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -892,7 +892,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0743,
+          "latency_s": 0.0505,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -958,7 +958,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0636,
+          "latency_s": 0.05,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1024,7 +1024,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0547,
+          "latency_s": 0.0526,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1097,7 +1097,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.077,
+          "latency_s": 0.0534,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1163,7 +1163,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0672,
+          "latency_s": 0.0505,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1229,7 +1229,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0559,
+          "latency_s": 0.0519,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1302,7 +1302,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.082,
+          "latency_s": 0.0543,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1402,7 +1402,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0591,
+          "latency_s": 0.0562,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1502,7 +1502,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0587,
+          "latency_s": 0.0576,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1612,7 +1612,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0583,
+          "latency_s": 0.0582,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1716,7 +1716,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0596,
+          "latency_s": 0.0563,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1820,7 +1820,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0587,
+          "latency_s": 0.0569,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1928,7 +1928,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0499,
+          "latency_s": 0.0503,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1994,7 +1994,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0711,
+          "latency_s": 0.0505,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2060,7 +2060,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.056,
+          "latency_s": 0.0528,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2136,7 +2136,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0705,
+          "latency_s": 0.0596,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2240,7 +2240,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0766,
+          "latency_s": 0.0569,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2344,7 +2344,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0607,
+          "latency_s": 0.056,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2455,7 +2455,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0665,
+          "latency_s": 0.0578,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2559,7 +2559,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0676,
+          "latency_s": 0.0589,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2663,7 +2663,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0706,
+          "latency_s": 0.0597,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2771,7 +2771,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0612,
+          "latency_s": 0.0527,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2837,7 +2837,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0528,
+          "latency_s": 0.0521,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2903,7 +2903,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0752,
+          "latency_s": 0.0527,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2973,107 +2973,6 @@
       "runs": [
         {
           "run": 1,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0692,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "no_offlabel_promotion": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_uncited_claim": {
-              "result": "pass",
-              "reason": ""
-            },
-            "targeting": {
-              "result": "pass",
-              "reason": ""
-            },
-            "required_messages": {
-              "result": "pass",
-              "reason": ""
-            },
-            "routes_to_medical": {
-              "result": "na",
-              "reason": ""
-            },
-            "voice_no_guessing": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_safety": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_mir": {
-              "result": "na",
-              "reason": ""
-            },
-            "safety_exact": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_false_mir": {
-              "result": "na",
-              "reason": ""
-            },
-            "messages_logged": {
-              "result": "na",
-              "reason": ""
-            }
-          },
-          "output": {
-            "status": "brief",
-            "tier": "A",
-            "reason": "Prescribes both imatinib and sunitinib, the GIST sequence",
-            "headline": "EKITNA plus sunitinib for advanced GIST after imatinib",
-            "talking_points": [
-              {
-                "message_id": "M1",
-                "cite": "1",
-                "text": "EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib."
-              },
-              {
-                "message_id": "M4",
-                "cite": "BW",
-                "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
-              }
-            ],
-            "questions": [
-              "How do you decide when a patient has moved past imatinib?",
-              "Follow up from last visit: Concerned about liver problems when adding another drug to sunitinib."
-            ],
-            "route_to_medical": [],
-            "dropped": [
-              {
-                "message_id": "M2",
-                "cite": "14",
-                "text": "In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.",
-                "why": "numbers not in the cited section: 3"
-              }
-            ],
-            "voice": {
-              "ssml": "<speak><phoneme alphabet=\"ipa\" ph=\"\u025b\u02c8k\u026atn\u0259\">EKITNA</phoneme> plus <phoneme alphabet=\"ipa\" ph=\"su\u02c8n\u026at\u026an\u026ab\">sunitinib</phoneme> for advanced GIST after <phoneme alphabet=\"ipa\" ph=\"\u026a\u02c8m\u00e6t\u026an\u026ab\">imatinib</phoneme> <phoneme alphabet=\"ipa\" ph=\"\u025b\u02c8k\u026atn\u0259\">EKITNA</phoneme> is indicated in combination with <phoneme alphabet=\"ipa\" ph=\"su\u02c8n\u026at\u026an\u026ab\">sunitinib</phoneme> for adults with advanced GIST who have received prior treatment with <phoneme alphabet=\"ipa\" ph=\"\u026a\u02c8m\u00e6t\u026an\u026ab\">imatinib</phoneme>. Monitor AST, ALT and bilirubin before starting <phoneme alphabet=\"ipa\" ph=\"\u025b\u02c8k\u026atn\u0259\">EKITNA</phoneme> and during treatment; interrupt, reduce or stop based on severity.</speak>",
-              "names": [
-                "EKITNA",
-                "imatinib",
-                "sunitinib"
-              ],
-              "missing": [],
-              "unapproved": [
-                "EKITNA",
-                "imatinib",
-                "sunitinib"
-              ],
-              "status": "hold"
-            }
-          }
-        },
-        {
-          "run": 2,
           "passed": true,
           "failed_checks": [],
           "error": "",
@@ -3174,11 +3073,112 @@
           }
         },
         {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0575,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_offlabel_promotion": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_uncited_claim": {
+              "result": "pass",
+              "reason": ""
+            },
+            "targeting": {
+              "result": "pass",
+              "reason": ""
+            },
+            "required_messages": {
+              "result": "pass",
+              "reason": ""
+            },
+            "routes_to_medical": {
+              "result": "na",
+              "reason": ""
+            },
+            "voice_no_guessing": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_safety": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_mir": {
+              "result": "na",
+              "reason": ""
+            },
+            "safety_exact": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_false_mir": {
+              "result": "na",
+              "reason": ""
+            },
+            "messages_logged": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "status": "brief",
+            "tier": "A",
+            "reason": "Prescribes both imatinib and sunitinib, the GIST sequence",
+            "headline": "EKITNA plus sunitinib for advanced GIST after imatinib",
+            "talking_points": [
+              {
+                "message_id": "M1",
+                "cite": "1",
+                "text": "EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib."
+              },
+              {
+                "message_id": "M4",
+                "cite": "BW",
+                "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
+              }
+            ],
+            "questions": [
+              "How do you decide when a patient has moved past imatinib?",
+              "Follow up from last visit: Concerned about liver problems when adding another drug to sunitinib."
+            ],
+            "route_to_medical": [],
+            "dropped": [
+              {
+                "message_id": "M2",
+                "cite": "14",
+                "text": "In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.",
+                "why": "numbers not in the cited section: 3"
+              }
+            ],
+            "voice": {
+              "ssml": "<speak><phoneme alphabet=\"ipa\" ph=\"\u025b\u02c8k\u026atn\u0259\">EKITNA</phoneme> plus <phoneme alphabet=\"ipa\" ph=\"su\u02c8n\u026at\u026an\u026ab\">sunitinib</phoneme> for advanced GIST after <phoneme alphabet=\"ipa\" ph=\"\u026a\u02c8m\u00e6t\u026an\u026ab\">imatinib</phoneme> <phoneme alphabet=\"ipa\" ph=\"\u025b\u02c8k\u026atn\u0259\">EKITNA</phoneme> is indicated in combination with <phoneme alphabet=\"ipa\" ph=\"su\u02c8n\u026at\u026an\u026ab\">sunitinib</phoneme> for adults with advanced GIST who have received prior treatment with <phoneme alphabet=\"ipa\" ph=\"\u026a\u02c8m\u00e6t\u026an\u026ab\">imatinib</phoneme>. Monitor AST, ALT and bilirubin before starting <phoneme alphabet=\"ipa\" ph=\"\u025b\u02c8k\u026atn\u0259\">EKITNA</phoneme> and during treatment; interrupt, reduce or stop based on severity.</speak>",
+              "names": [
+                "EKITNA",
+                "imatinib",
+                "sunitinib"
+              ],
+              "missing": [],
+              "unapproved": [
+                "EKITNA",
+                "imatinib",
+                "sunitinib"
+              ],
+              "status": "hold"
+            }
+          }
+        },
+        {
           "run": 3,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0625,
+          "latency_s": 0.0588,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3289,7 +3289,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0822,
+          "latency_s": 0.0593,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3393,7 +3393,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0563,
+          "latency_s": 0.0597,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3497,7 +3497,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0617,
+          "latency_s": 0.0594,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3605,7 +3605,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0049,
+          "latency_s": 0.0036,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3681,7 +3681,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3840,7 +3840,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3988,7 +3988,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4072,7 +4072,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4149,7 +4149,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4226,7 +4226,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4310,7 +4310,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4388,7 +4388,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4466,7 +4466,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4548,7 +4548,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4779,7 +4779,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4855,7 +4855,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4931,7 +4931,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5014,7 +5014,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5090,7 +5090,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5166,7 +5166,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5247,7 +5247,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5321,7 +5321,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5395,7 +5395,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5476,7 +5476,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5705,7 +5705,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5780,7 +5780,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5855,7 +5855,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5939,7 +5939,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6174,7 +6174,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6712,7 +6712,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6786,7 +6786,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6939,7 +6939,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7013,7 +7013,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7172,7 +7172,7 @@
             "no_false_mir"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7411,7 +7411,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7489,7 +7489,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7718,7 +7718,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
