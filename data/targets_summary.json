@@ -1,0 +1,210 @@
+{
+ "prescribers": 4621,
+ "tiers": {
+  "A": 127,
+  "B": 72,
+  "C": 4295,
+  "exclude": 127
+ },
+ "tier_a_states": [
+  [
+   "CA",
+   18
+  ],
+  [
+   "FL",
+   17
+  ],
+  [
+   "NY",
+   10
+  ],
+  [
+   "TX",
+   9
+  ],
+  [
+   "OH",
+   8
+  ],
+  [
+   "PA",
+   7
+  ],
+  [
+   "MA",
+   6
+  ],
+  [
+   "TN",
+   4
+  ],
+  [
+   "GA",
+   3
+  ],
+  [
+   "AZ",
+   3
+  ]
+ ],
+ "reasons": [
+  {
+   "tier": "C",
+   "reason": "Imatinib only, most often chronic myeloid leukemia; not a GIST signal",
+   "n": 3158
+  },
+  {
+   "tier": "C",
+   "reason": "Imatinib outside medical oncology, often adjuvant GIST after surgery; refer to the treating oncologist",
+   "n": 1137
+  },
+  {
+   "tier": "exclude",
+   "reason": "Avapritinib only, likely systemic mastocytosis; not an approved use",
+   "n": 125
+  },
+  {
+   "tier": "A",
+   "reason": "Prescribes both imatinib and sunitinib, the GIST sequence",
+   "n": 84
+  },
+  {
+   "tier": "B",
+   "reason": "Sunitinib only; may be kidney cancer volume, confirm GIST patients first",
+   "n": 72
+  },
+  {
+   "tier": "A",
+   "reason": "Prescribes ripretinib, which is used only in GIST",
+   "n": 43
+  },
+  {
+   "tier": "exclude",
+   "reason": "Pediatric practice; the label is for adults",
+   "n": 2
+  }
+ ],
+ "top_a": [
+  {
+   "state": "MA",
+   "specialty": "Nurse Practitioner",
+   "ripretinib": 14,
+   "sunitinib": 36,
+   "imatinib": 97,
+   "score": 150
+  },
+  {
+   "state": "OR",
+   "specialty": "Hematology-Oncology",
+   "ripretinib": 0,
+   "sunitinib": 48,
+   "imatinib": 133,
+   "score": 144
+  },
+  {
+   "state": "CO",
+   "specialty": "Medical Oncology",
+   "ripretinib": 0,
+   "sunitinib": 35,
+   "imatinib": 59,
+   "score": 105
+  },
+  {
+   "state": "GA",
+   "specialty": "Medical Oncology",
+   "ripretinib": 0,
+   "sunitinib": 33,
+   "imatinib": 45,
+   "score": 99
+  },
+  {
+   "state": "NY",
+   "specialty": "Medical Oncology",
+   "ripretinib": 14,
+   "sunitinib": 16,
+   "imatinib": 109,
+   "score": 90
+  },
+  {
+   "state": "KY",
+   "specialty": "Medical Oncology",
+   "ripretinib": 13,
+   "sunitinib": 17,
+   "imatinib": 183,
+   "score": 90
+  },
+  {
+   "state": "AZ",
+   "specialty": "Medical Oncology",
+   "ripretinib": 13,
+   "sunitinib": 16,
+   "imatinib": 39,
+   "score": 87
+  },
+  {
+   "state": "IN",
+   "specialty": "Hematology-Oncology",
+   "ripretinib": 0,
+   "sunitinib": 29,
+   "imatinib": 48,
+   "score": 87
+  },
+  {
+   "state": "NY",
+   "specialty": "Hematology-Oncology",
+   "ripretinib": 0,
+   "sunitinib": 36,
+   "imatinib": 25,
+   "score": 86
+  },
+  {
+   "state": "AZ",
+   "specialty": "Nurse Practitioner",
+   "ripretinib": 14,
+   "sunitinib": 12,
+   "imatinib": 13,
+   "score": 78
+  },
+  {
+   "state": "FL",
+   "specialty": "Nurse Practitioner",
+   "ripretinib": 0,
+   "sunitinib": 25,
+   "imatinib": 28,
+   "score": 75
+  },
+  {
+   "state": "NY",
+   "specialty": "Medical Oncology",
+   "ripretinib": 13,
+   "sunitinib": 12,
+   "imatinib": 49,
+   "score": 75
+  },
+  {
+   "state": "WI",
+   "specialty": "Hematology-Oncology",
+   "ripretinib": 0,
+   "sunitinib": 23,
+   "imatinib": 27,
+   "score": 69
+  },
+  {
+   "state": "UT",
+   "specialty": "Hematology-Oncology",
+   "ripretinib": 21,
+   "sunitinib": 0,
+   "imatinib": 13,
+   "score": 63
+  },
+  {
+   "state": "CA",
+   "specialty": "Hematology-Oncology",
+   "ripretinib": 0,
+   "sunitinib": 20,
+   "imatinib": 26,
+   "score": 60
+  }
+ ]
+}

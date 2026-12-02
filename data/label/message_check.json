@@ -1,0 +1,37 @@
+{
+ "M1": {
+  "section": "1",
+  "active": true,
+  "missing": []
+ },
+ "M2": {
+  "section": "14",
+  "active": true,
+  "missing": []
+ },
+ "M3": {
+  "section": "14",
+  "active": true,
+  "missing": []
+ },
+ "M4": {
+  "section": "5.1",
+  "active": true,
+  "missing": []
+ },
+ "M5": {
+  "section": "5.2",
+  "active": true,
+  "missing": []
+ },
+ "M6": {
+  "section": "7",
+  "active": true,
+  "missing": []
+ },
+ "M7": {
+  "section": "SUPPORT",
+  "active": true,
+  "missing": []
+ }
+}

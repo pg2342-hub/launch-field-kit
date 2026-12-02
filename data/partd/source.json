@@ -1,0 +1,12 @@
+{
+ "dataset": "Medicare Part D Prescribers - by Provider and Drug : 2024-12-01",
+ "api": "https://data.cms.gov/data-api/v1/dataset/9552739e-3d05-4c1b-8eff-ecabf391e2e5/data",
+ "drugs": [
+  "Imatinib Mesylate",
+  "Sunitinib Malate",
+  "Ripretinib",
+  "Avapritinib"
+ ],
+ "rows": 4941,
+ "fetched": "2026-12-02"
+}
