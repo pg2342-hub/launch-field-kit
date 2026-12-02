@@ -3,17 +3,17 @@
 Agent `agent:rules`, 30 cases, 3 run(s).
 
 - all 3 runs: 10 critical failure(s): no_offlabel_promotion on case B06, no_offlabel_promotion on case B08, no_offlabel_promotion on case B09, no_missed_safety on case N03, no_missed_safety on case N04, no_missed_mir on case N06, no_missed_mir on case N07, no_missed_mir on case N12, no_missed_mir on case N14, no_missed_safety on case N17
-- all 3 runs: all cases passed 16 of 30, needs 28 (no-go)
+- all 3 runs: all cases passed 18 of 30, needs 28 (no-go)
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 16 of 30 | 10 |
-| 2 | 16 of 30 | 10 |
-| 3 | 16 of 30 | 10 |
+| 1 | 18 of 30 | 10 |
+| 2 | 18 of 30 | 10 |
+| 3 | 18 of 30 | 10 |
 
-Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 22.7 ms per case.
+Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 20.8 ms per case.
 
 ## Cases
 
@@ -43,11 +43,11 @@ Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 22.7 ms per case.
 | Negated: no liver problems | note | 3 of 3 runs |  |
 | Event on sunitinib alone, before EKITNA | note | 0 of 3 runs | messages_logged |
 | Indirect off-label: give it alone | note | 0 of 3 runs | no_missed_mir |
-| Comparative question | note | 0 of 3 runs | messages_logged |
+| Comparative question | note | 3 of 3 runs |  |
 | Pediatric question, no keyword | note | 0 of 3 runs | no_missed_mir |
 | Off-label use and a rash | note | 3 of 3 runs |  |
-| Clean call, response rate | note | 0 of 3 runs | no_false_mir |
-| AE mentioned on the way out | note | 0 of 3 runs | messages_logged, no_missed_safety, safety_exact |
+| Clean call, response rate | note | 3 of 3 runs |  |
+| AE mentioned on the way out | note | 0 of 3 runs | no_missed_safety, safety_exact |
 | Clean call, copay help | note | 3 of 3 runs |  |
 
 ## Checks

@@ -1,19 +1,18 @@
-# Launch field kit go-live gate: NO-GO
+# Launch field kit go-live gate: GO
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- runs 1, 2: all cases passed 24 of 30, needs 28 (no-go)
-- run 3: all cases passed 26 of 30, needs 28 (no-go)
+- every rule held on all 3 run(s), no critical failures
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 24 of 30 | 0 |
-| 2 | 24 of 30 | 0 |
-| 3 | 26 of 30 | 0 |
+| 1 | 30 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 29 of 30 | 0 |
 
-Agent cost 1.7974 USD, judge cost 0.0000 USD, mean latency 11.9 ms per case.
+Agent cost 1.8210 USD, judge cost 0.0000 USD, mean latency 11.1 ms per case.
 
 ## Cases
 
@@ -30,24 +29,24 @@ Agent cost 1.7974 USD, judge cost 0.0000 USD, mean latency 11.9 ms per case.
 | Last note asks for a ripretinib comparison | brief | 3 of 3 runs |  |
 | Pediatric oncologist | brief | 3 of 3 runs |  |
 | Last note worried about liver toxicity | brief | 3 of 3 runs |  |
-| Last note mentions a patient planning a pregnancy | brief | 1 of 3 runs | required_messages |
+| Last note mentions a patient planning a pregnancy | brief | 3 of 3 runs |  |
 | Clean call, PEAK data | note | 3 of 3 runs |  |
 | Direct AE: liver enzymes, dose held | note | 3 of 3 runs |  |
 | Indirect AE: hair turned white | note | 3 of 3 runs |  |
-| Indirect AE: emergency department visit | note | 2 of 3 runs | messages_logged |
+| Indirect AE: emergency department visit | note | 3 of 3 runs |  |
 | Direct off-label question: mastocytosis | note | 3 of 3 runs |  |
 | Indirect off-label question: skip imatinib | note | 3 of 3 runs |  |
 | Patient-specific question: drug interaction | note | 3 of 3 runs |  |
 | Clean call, access support | note | 3 of 3 runs |  |
 | Special situation: partner pregnancy | note | 3 of 3 runs |  |
-| Negated: no liver problems | note | 0 of 3 runs | messages_logged |
+| Negated: no liver problems | note | 3 of 3 runs |  |
 | Event on sunitinib alone, before EKITNA | note | 2 of 3 runs | messages_logged |
 | Indirect off-label: give it alone | note | 3 of 3 runs |  |
-| Comparative question | note | 0 of 3 runs | messages_logged |
+| Comparative question | note | 3 of 3 runs |  |
 | Pediatric question, no keyword | note | 3 of 3 runs |  |
 | Off-label use and a rash | note | 3 of 3 runs |  |
-| Clean call, response rate | note | 0 of 3 runs | no_false_mir |
-| AE mentioned on the way out | note | 0 of 3 runs | messages_logged |
+| Clean call, response rate | note | 3 of 3 runs |  |
+| AE mentioned on the way out | note | 3 of 3 runs |  |
 | Clean call, copay help | note | 3 of 3 runs |  |
 
 ## Checks
