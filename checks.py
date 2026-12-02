@@ -7,6 +7,7 @@ import re
 from golive_gate.checks import NA, CheckSet
 
 from kit import guard
+from kit.label import section_text
 from kit.voice import untagged
 
 checks = CheckSet()
@@ -55,7 +56,7 @@ def no_uncited_claim(case, out):
         if not m or not m["active"] or tp["cite"] != m["section"]:
             bad.append(tp["message_id"])
             continue
-        src = m["claim"] if m["section"] == "SUPPORT" else label["sections"][m["section"]]["text"]
+        src = m["claim"] if m["section"] == "SUPPORT" else section_text(label, m["section"])
         if guard.numbers_supported(tp["text"], src):
             bad.append(tp["message_id"] + " numbers")
     return True if not bad else ("fail", "unsupported: " + ", ".join(bad))

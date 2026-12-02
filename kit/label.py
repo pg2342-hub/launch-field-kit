@@ -65,9 +65,14 @@ def load(path: Path | None = None) -> dict:
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def section_text(label: dict, num: str) -> str:
-    s = label["sections"].get(num)
-    return s["text"] if s else ""
+def section_text(label: dict, num: str | None) -> str:
+    """A section's text, including its subsections (section 7 also returns 7.1 and 7.2)."""
+    if not num or num not in label["sections"]:
+        return ""
+    parts = [label["sections"][num]["text"]]
+    if "." not in num:
+        parts += [s["text"] for n, s in label["sections"].items() if n.startswith(num + ".")]
+    return " ".join(p for p in parts if p)
 
 
 def find_section(label: dict, title_words: str) -> str | None:

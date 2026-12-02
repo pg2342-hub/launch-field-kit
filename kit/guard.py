@@ -17,6 +17,8 @@ from pathlib import Path
 
 import yaml
 
+from kit.label import section_text
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 NUM = re.compile(r"\d+(?:\.\d+)?")
@@ -65,7 +67,7 @@ def guard_brief(draft: dict, messages: dict, label: dict) -> dict:
         if cite != msg["section"]:
             dropped.append({**tp, "why": f"cites {cite or 'nothing'}, message {mid} lives in {msg['section']}"})
             continue
-        src = msg["claim"] if msg["section"] == "SUPPORT" else label["sections"].get(cite, {}).get("text", "")
+        src = msg["claim"] if msg["section"] == "SUPPORT" else section_text(label, cite)
         bad_nums = numbers_supported(text, src)
         if bad_nums:
             dropped.append({**tp, "why": "numbers not in the cited section: " + ", ".join(bad_nums)})
