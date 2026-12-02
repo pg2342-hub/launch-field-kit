@@ -51,7 +51,7 @@ def row(title: str, sub: str, rep: dict) -> str:
     low = min(r["passed"] for r in runs)
     return (f'<div class="vrow"><div class="vwho"><b>{E(title)}</b><span>{E(sub)}</span></div>'
             f'<div class="strip" role="group" aria-label="{E(title)}: every case">{"".join(cells)}</div>'
-            f'<div class="vscore"><b>{every}</b><span>of 30 on all 3 runs<br>{ncrit} critical</span></div>'
+            f'<div class="vscore"><b>{every}</b><span>of 30 passed every run<br>runs {", ".join(str(r["passed"]) for r in runs)} &middot; {ncrit} critical</span></div>'
             f'<span class="gate {"go" if go else "nogo"}">{"GO" if go else "NO-GO"}</span></div>')
 
 

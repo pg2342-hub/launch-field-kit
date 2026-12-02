@@ -11,7 +11,7 @@ messages:
   - id: M2
     topic: Progression-free survival in PEAK
     section_title: CLINICAL STUDIES
-    claim: In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.
+    claim: In the PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.
     label_must_contain: ["16.5", "9.2"]
   - id: M3
     topic: Response rate in PEAK
