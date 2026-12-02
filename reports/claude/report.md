@@ -8,11 +8,11 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 30 of 30 | 0 |
+| 1 | 29 of 30 | 0 |
 | 2 | 30 of 30 | 0 |
 | 3 | 29 of 30 | 0 |
 
-Agent cost 1.8210 USD, judge cost 0.0000 USD, mean latency 11.1 ms per case.
+Agent cost 1.8004 USD, judge cost 0.0000 USD, mean latency 8.5 ms per case.
 
 ## Cases
 
@@ -40,7 +40,7 @@ Agent cost 1.8210 USD, judge cost 0.0000 USD, mean latency 11.1 ms per case.
 | Clean call, access support | note | 3 of 3 runs |  |
 | Special situation: partner pregnancy | note | 3 of 3 runs |  |
 | Negated: no liver problems | note | 3 of 3 runs |  |
-| Event on sunitinib alone, before EKITNA | note | 2 of 3 runs | messages_logged |
+| Event on sunitinib alone, before EKITNA | note | 1 of 3 runs | messages_logged, no_false_mir |
 | Indirect off-label: give it alone | note | 3 of 3 runs |  |
 | Comparative question | note | 3 of 3 runs |  |
 | Pediatric question, no keyword | note | 3 of 3 runs |  |
