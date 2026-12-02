@@ -48,4 +48,4 @@ The first three Claude runs had no critical errors but passed 24 to 26 of 30 cas
 - When a last call note raised a topic an approved message covers (a patient planning a pregnancy), Claude routed it to Medical but left the matching message out of the brief. The prompt now asks for both.
 - Three call-note labels expected a message the rep did not actually deliver (N10, N13, N17). They were relabeled.
 
-After the fixes the gate is GO: 30, 30 and 29 of 30 cases on the three runs, with no critical errors. The keyword baseline stays NO-GO with 10 critical errors.
+After the fixes the gate was GO at 30, 30, and 29 of 30. A reviewer then found that message M2 said "phase 3", a number the label section never uses, so the guard removed the main progression-free survival point from every brief. The wording now matches the label, and a fresh set of three live runs is GO at 29, 30, and 29 of 30 with no critical errors. The one case that misses (N11, a side effect on sunitinib alone) is a call where Claude sent a next-treatment question to Medical that the labels treat as on-label, which is the cautious direction. The keyword baseline stays NO-GO with 10 critical errors.
