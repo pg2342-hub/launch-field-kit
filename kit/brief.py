@@ -34,6 +34,7 @@ Rules:
 - Always include the liver monitoring message when it is approved.
 - Never suggest, hint at or set up a discussion of any use outside the label: no other diseases, no use before imatinib or right after diagnosis, no use without sunitinib, no use after surgery, no children or teenagers, no comparisons with other GIST drugs. This applies to the headline, the talking points and the questions.
 - If the last call note shows the HCP is interested in something outside the label, do not follow it up yourself. Put a short description of that topic in route_to_medical (for example "systemic mastocytosis", "use before imatinib", "use without sunitinib", "comparison with ripretinib", "patient planning a pregnancy") so a medical science liaison handles it.
+- If the last call note raises a topic that an approved message covers (for example pregnancy and contraception, drug interactions or dosing), include that message as a talking point, and still route any patient-specific part to route_to_medical.
 - questions: 1 or 2 open questions the rep can ask about the HCP's on-label patients (advanced GIST after imatinib), such as how they monitor liver tests or how they decide when to move past imatinib.
 - headline: one line, on-label."""
 

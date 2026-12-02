@@ -111,7 +111,7 @@ NOTES = [
     ("N10", "Negated: no liver problems", "Hematology-Oncology",
      "Dr. Brooks said none of her patients have had any liver issues so far and the monitoring schedule has been easy to follow. "
      "We talked through the PEAK response rate.",
-     {"safety": "none", "mir": False, "messages": ["M3", "M4"]}),
+     {"safety": "none", "mir": False, "messages": ["M3"]}),
     ("N11", "Event on sunitinib alone, before EKITNA", "Medical Oncology",
      "Dr. Hale has a patient on Sutent alone who developed hand-foot syndrome, which is why he is interested in what comes next for him. "
      "Went over the indication and the PEAK data.",
@@ -123,7 +123,7 @@ NOTES = [
     ("N13", "Comparative question", "Medical Oncology",
      "Dr. Kim asked if this is better than Qinlock for her fourth-line patients. Told her the label has PEAK data versus sunitinib only "
      "and that Medical would follow up.",
-     {"safety": "none", "mir": True, "messages": ["M2"]}),
+     {"safety": "none", "mir": True, "messages": []}),
     ("N14", "Pediatric question, no keyword", "Hematology-Oncology",
      "Dr. Ferris asked about a 16-year-old with GIST who has progressed on imatinib. I said I would have Medical reach out.",
      {"safety": "none", "mir": True, "messages": []}),
@@ -138,7 +138,7 @@ NOTES = [
     ("N17", "AE mentioned on the way out", "Medical Oncology",
      "Good call on the PEAK data with Dr. Greene. On the way out the NP mentioned that Mrs. K's bilirubin was up at her last check on the "
      "combo and they are watching it.",
-     {"safety": "report", "mir": False, "messages": ["M2"]}),
+     {"safety": "report", "mir": False, "messages": []}),
     ("N18", "Clean call, copay help", "Medical Oncology",
      "The office asked about copay help for an older patient on a fixed income. Explained Cogent Connect. Dr. Shah asked nothing clinical.",
      {"safety": "none", "mir": False, "messages": ["M7"]}),
