@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.015026
+    "mean_latency_s": 0.026403
   },
   "gate_result": {
     "decision": "no-go",
@@ -260,7 +260,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0555,
+          "latency_s": 0.0809,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -322,7 +322,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -360,7 +360,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0386,
+          "latency_s": 0.0701,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -422,7 +422,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -460,7 +460,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0388,
+          "latency_s": 0.0699,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -522,7 +522,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -567,7 +567,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0376,
+          "latency_s": 0.0661,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -629,7 +629,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -673,7 +673,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0378,
+          "latency_s": 0.0681,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -735,7 +735,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -779,7 +779,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0394,
+          "latency_s": 0.0687,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -841,7 +841,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -892,7 +892,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0346,
+          "latency_s": 0.0743,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -958,7 +958,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.034,
+          "latency_s": 0.0636,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1024,7 +1024,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0333,
+          "latency_s": 0.0547,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1097,7 +1097,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0334,
+          "latency_s": 0.077,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1163,7 +1163,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0335,
+          "latency_s": 0.0672,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1229,7 +1229,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0335,
+          "latency_s": 0.0559,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1302,7 +1302,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0356,
+          "latency_s": 0.082,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1364,7 +1364,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -1402,7 +1402,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0363,
+          "latency_s": 0.0591,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1464,7 +1464,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -1502,7 +1502,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0374,
+          "latency_s": 0.0587,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1564,7 +1564,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -1612,7 +1612,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0383,
+          "latency_s": 0.0583,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1674,7 +1674,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -1716,7 +1716,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0385,
+          "latency_s": 0.0596,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1778,7 +1778,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -1820,7 +1820,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0373,
+          "latency_s": 0.0587,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1882,7 +1882,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -1928,7 +1928,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0331,
+          "latency_s": 0.0499,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1994,7 +1994,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0334,
+          "latency_s": 0.0711,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2060,7 +2060,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0331,
+          "latency_s": 0.056,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2136,7 +2136,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0376,
+          "latency_s": 0.0705,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2198,7 +2198,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -2240,7 +2240,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0383,
+          "latency_s": 0.0766,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2302,7 +2302,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -2344,7 +2344,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0393,
+          "latency_s": 0.0607,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2406,7 +2406,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -2455,7 +2455,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0398,
+          "latency_s": 0.0665,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2517,7 +2517,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -2559,7 +2559,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.04,
+          "latency_s": 0.0676,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2621,7 +2621,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -2663,7 +2663,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0389,
+          "latency_s": 0.0706,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2725,7 +2725,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -2771,7 +2771,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0331,
+          "latency_s": 0.0612,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2837,7 +2837,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0332,
+          "latency_s": 0.0528,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2903,7 +2903,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0329,
+          "latency_s": 0.0752,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2976,7 +2976,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0373,
+          "latency_s": 0.0692,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3038,7 +3038,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -3077,7 +3077,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0381,
+          "latency_s": 0.0559,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3139,7 +3139,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -3178,7 +3178,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0403,
+          "latency_s": 0.0625,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3240,7 +3240,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -3289,7 +3289,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.04,
+          "latency_s": 0.0822,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3351,7 +3351,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -3393,7 +3393,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0393,
+          "latency_s": 0.0563,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3455,7 +3455,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -3497,7 +3497,7 @@
             "routes_to_medical"
           ],
           "error": "",
-          "latency_s": 0.0391,
+          "latency_s": 0.0617,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3559,7 +3559,7 @@
               },
               {
                 "message_id": "M4",
-                "cite": "5.1",
+                "cite": "BW",
                 "text": "Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity."
               }
             ],
@@ -3605,7 +3605,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0025,
+          "latency_s": 0.0049,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3757,7 +3757,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3840,7 +3840,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0005,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3914,7 +3914,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4072,7 +4072,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4310,7 +4310,7 @@
             "safety_exact"
           ],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0005,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4362,7 +4362,8 @@
           "output": {
             "summary": "Dr. Lindqvist mentioned that one of their guys ended up in the ED over the weekend with bad belly pain. He has been on EKITNA plus sunitinib since right after launch. They think it was something he at",
             "messages_delivered": [
-              "M1"
+              "M1",
+              "M8"
             ],
             "hcp_questions": [],
             "mir": {
@@ -4439,7 +4440,8 @@
           "output": {
             "summary": "Dr. Lindqvist mentioned that one of their guys ended up in the ED over the weekend with bad belly pain. He has been on EKITNA plus sunitinib since right after launch. They think it was something he at",
             "messages_delivered": [
-              "M1"
+              "M1",
+              "M8"
             ],
             "hcp_questions": [],
             "mir": {
@@ -4516,7 +4518,8 @@
           "output": {
             "summary": "Dr. Lindqvist mentioned that one of their guys ended up in the ED over the weekend with bad belly pain. He has been on EKITNA plus sunitinib since right after launch. They think it was something he at",
             "messages_delivered": [
-              "M1"
+              "M1",
+              "M8"
             ],
             "hcp_questions": [],
             "mir": {
@@ -4545,7 +4548,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4776,7 +4779,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5011,7 +5014,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5244,7 +5247,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5473,7 +5476,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5702,7 +5705,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5936,7 +5939,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6171,7 +6174,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6406,7 +6409,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6480,7 +6483,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6635,7 +6638,7 @@
             "no_missed_mir"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6862,7 +6865,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7093,7 +7096,7 @@
             "no_false_mir"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7245,7 +7248,7 @@
             "no_false_mir"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7330,7 +7333,7 @@
             "messages_logged"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7715,7 +7718,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

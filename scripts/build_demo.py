@@ -84,7 +84,7 @@ def tier_visual(summary: dict | None) -> str:
 
 
 def brief_card(out: dict, msgs: dict) -> str:
-    pts = "".join(f'<li><span class="tag">{E(t["message_id"])} &middot; label {E(t["cite"]) if t["cite"] != "SUPPORT" else "support"}</span> '
+    pts = "".join(f'<li><span class="tag">{E(t["message_id"])} &middot; {("label " + E(t["cite"])) if t["cite"] not in ("SUPPORT", "BW") else ("boxed warning" if t["cite"] == "BW" else "support")}</span> '
                   f'{E(t["text"])}</li>' for t in out["talking_points"])
     qs = "".join(f"<li>{E(q)}</li>" for q in out["questions"])
     route = "".join(f"<li>{E(r)}</li>" for r in out["route_to_medical"]) or "<li>Nothing</li>"

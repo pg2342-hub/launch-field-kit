@@ -15,7 +15,7 @@
   "missing": []
  },
  "M4": {
-  "section": "5.1",
+  "section": "BW",
   "active": true,
   "missing": []
  },
@@ -26,6 +26,11 @@
  },
  "M6": {
   "section": "7",
+  "active": true,
+  "missing": []
+ },
+ "M8": {
+  "section": "2.1",
   "active": true,
   "missing": []
  },

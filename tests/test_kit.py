@@ -28,7 +28,7 @@ Median PFS 16.5 months versus 9.2 months.
 
 def test_parse_skips_highlights_and_contents():
     s = label.parse(SAMPLE)
-    assert list(s) == ["1", "5", "5.1", "14"]
+    assert list(s) == ["1", "5", "5.1", "14"]  # no boxed warning in this sample
     assert "sunitinib" in s["1"]["text"]
     assert s["5.1"]["title"] == "Hepatotoxicity"
 

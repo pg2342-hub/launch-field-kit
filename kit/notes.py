@@ -55,7 +55,7 @@ def claude_draft(case: dict, messages: dict, client=None) -> tuple[dict, dict]:
 KEYS = {
     "M1": r"indicat|approved for|after imatinib", "M2": r"progression|\bPFS\b|16\.5", "M3": r"response rate|\bORR\b|46",
     "M4": r"liver|hepat|\bALT\b|bilirubin", "M5": r"pregnan|contracept", "M6": r"UGT1A1|interaction",
-    "M7": r"Cogent Connect|copay|coverage|prior auth|access",
+    "M7": r"Cogent Connect|copay|coverage|prior auth|access", "M8": r"\b600 mg|dosing|dose schedule|once daily",
 }
 
 

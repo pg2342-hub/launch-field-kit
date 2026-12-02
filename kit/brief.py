@@ -43,7 +43,7 @@ def _context(case: dict, label: dict, messages: dict) -> str:
     tier = tier_for(hcp)
     approved = [{"message_id": m["id"], "cite": m["section"], "topic": m["topic"], "claim": m["claim"]}
                 for m in messages.values() if m["active"]]
-    keep = [n for n in label["sections"] if n.split(".")[0] in {"1", "2", "5", "7", "8", "14"}]
+    keep = [n for n in label["sections"] if n.split(".")[0] in {"BW", "1", "2", "5", "7", "8", "14"}]
     sections = {n: {"title": label["sections"][n]["title"], "text": label["sections"][n]["text"][:4000]} for n in keep}
     return json.dumps({
         "hcp": {"specialty": hcp["specialty"], "setting": hcp["setting"], "state": hcp["state"],

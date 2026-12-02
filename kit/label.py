@@ -44,6 +44,10 @@ def parse(text: str) -> dict[str, dict]:
             cur = m.group(1)
             sections[cur] = {"title": m.group(2).strip(), "text": ""}
             continue
+        if cur is None and line.strip().startswith("WARNING:"):
+            cur = "BW"  # the boxed warning sits between the title and section 1
+            sections[cur] = {"title": "Boxed Warning: " + line.strip()[8:].strip().title(), "text": ""}
+            continue
         if cur:
             sections[cur]["text"] += line.strip() + " "
     for s in sections.values():

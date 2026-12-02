@@ -13,6 +13,10 @@
   }
  },
  "sections": {
+  "BW": {
+   "title": "Boxed Warning: Hepatotoxicity",
+   "text": "EKITNA, in combination with sunitinib, can cause hepatotoxicity. Monitor AST, ALT, and bilirubin before initiating, and during treatment with, EKITNA. Interrupt, reduce the dose, or discontinue EKITNA based on severity [see Dosage and Administration (2.2), Warnings and Precautions (5.1)]."
+  },
   "1": {
    "title": "INDICATIONS AND USAGE",
    "text": "EKITNA™, in combination with sunitinib, is indicated for the treatment of adult patients with advanced gastrointestinal stromal tumors (GIST) who have received prior treatment with imatinib."

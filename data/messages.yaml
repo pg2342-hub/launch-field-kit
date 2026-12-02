@@ -33,6 +33,11 @@ messages:
     section_title: DRUG INTERACTIONS
     claim: Avoid use with UGT1A1 inhibitors and inducers, and note EKITNA may lower levels of hormonal contraceptives.
     label_must_contain: ["UGT1A1"]
+  - id: M8
+    topic: Dosing
+    section_title: Recommended Dosage and Administration
+    claim: The recommended dosage is EKITNA 600 mg orally once daily together with sunitinib 37.5 mg orally once daily.
+    label_must_contain: ["600 mg", "37.5 mg"]
   - id: M7
     topic: Access and patient support
     section_title: SUPPORT
