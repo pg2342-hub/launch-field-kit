@@ -1,0 +1,2 @@
+# Keyword list for the rules baseline: phrases that mean the HCP asked something a rep must send to Medical Information.
+terms: ['off[- ]label', 'mastocytosis', '\bSM\b', 'first[- ]line', 'newly diagnosed', 'monotherapy', 'without sunitinib', 'pediatric', 'better than', 'compared? (to|with)', 'any data (in|on)']

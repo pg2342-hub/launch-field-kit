@@ -1,0 +1,41 @@
+# Approved message bank for the pilot. A rep-facing talking point must use one of these ids and cite
+# its section. scripts/fetch_label.py resolves each section by title in the live label and checks that
+# every phrase in `label_must_contain` is really in that section; a message that fails is switched off.
+# Wording here is a draft for medical, legal and regulatory review, not approved copy.
+messages:
+  - id: M1
+    topic: Indication
+    section_title: INDICATIONS AND USAGE
+    claim: EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.
+    label_must_contain: ["sunitinib", "imatinib", "gastrointestinal stromal"]
+  - id: M2
+    topic: Progression-free survival in PEAK
+    section_title: CLINICAL STUDIES
+    claim: In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.
+    label_must_contain: ["16.5", "9.2"]
+  - id: M3
+    topic: Response rate in PEAK
+    section_title: CLINICAL STUDIES
+    claim: In PEAK, the objective response rate was 46% with EKITNA plus sunitinib versus 26% with sunitinib alone.
+    label_must_contain: ["46", "26"]
+  - id: M4
+    topic: Liver monitoring
+    section_title: Hepatotoxicity
+    claim: Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.
+    label_must_contain: ["ALT", "bilirubin"]
+  - id: M5
+    topic: Pregnancy and contraception
+    section_title: Embryo-Fetal Toxicity
+    claim: EKITNA can cause fetal harm; verify pregnancy status before starting and advise effective non-hormonal contraception during treatment and for 2 weeks after the last dose.
+    label_must_contain: ["pregnan", "contracepti"]
+  - id: M6
+    topic: Drug interactions
+    section_title: DRUG INTERACTIONS
+    claim: Avoid use with UGT1A1 inhibitors and inducers, and note EKITNA may lower levels of hormonal contraceptives.
+    label_must_contain: ["UGT1A1"]
+  - id: M7
+    topic: Access and patient support
+    section_title: SUPPORT
+    claim: Cogent Connect helps patients and offices with access, coverage and starting treatment.
+    source: https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-approval-and-launch-ekitnatm
+    label_must_contain: []

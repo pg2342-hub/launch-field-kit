@@ -1,0 +1,5 @@
+# Keyword list used by the rules baseline and as a guardrail: if it fires on a sentence that also mentions a
+# patient, and the model did not report a safety event, the record goes to a human for safety review.
+terms: ['adverse event', 'side effect', 'toxicity', 'hospitali[sz]ed', '\bER visit', 'emergency room', 'liver enzymes', '\bALT\b', '\bAST\b', 'jaundice', 'rash', 'diarrh', 'hypertension', 'pregnan', 'dose (was )?(held|reduced|interrupted)', 'stopped (taking|the drug)']
+patient: ['patient', '\bpt\b', '\bher\b', '\bhis\b', '\bshe\b', '\bhe\b', '\bMr\.?', '\bMrs\.?', '\bMs\.?']
+negation: ['\bno\b', '\bnone\b', '\bnever\b', '\bwithout\b', "haven't", 'has not', 'have not', 'no one']

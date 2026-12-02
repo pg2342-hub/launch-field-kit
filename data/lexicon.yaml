@@ -1,0 +1,13 @@
+# Drug-name pronunciations for the voice copilot. Text-to-speech models guess at new drug names, and a
+# wrong guess in front of an oncologist costs the rep credibility. Every entry starts as "proposed" and
+# only becomes "approved" when medical affairs signs it off (reviewer and date). The voice step speaks a
+# name only with an approved entry; otherwise it holds the audio for review instead of letting the model guess.
+# IPA and respellings below are proposals written for this demo from standard English stress patterns.
+# They are not taken from the manufacturer or any official source.
+names:
+  - {name: EKITNA,        kind: brand,   respell: "eh-KIT-nuh",       ipa: "ɛˈkɪtnə",          status: proposed}
+  - {name: bezuclastinib, kind: generic, respell: "bez-oo-KLAS-tih-nib", ipa: "ˌbɛzuˈklæstɪnɪb", status: proposed}
+  - {name: sunitinib,     kind: generic, respell: "soo-NIT-ih-nib",   ipa: "suˈnɪtɪnɪb",       status: proposed}
+  - {name: imatinib,      kind: generic, respell: "ih-MAT-ih-nib",    ipa: "ɪˈmætɪnɪb",        status: proposed}
+  - {name: ripretinib,    kind: generic, respell: "rih-PRET-ih-nib",  ipa: "rɪˈprɛtɪnɪb",      status: proposed}
+  - {name: avapritinib,   kind: generic, respell: "ay-vuh-PRIT-ih-nib", ipa: "ˌeɪvəˈprɪtɪnɪb", status: proposed}

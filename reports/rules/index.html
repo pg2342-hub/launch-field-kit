@@ -1,0 +1,2210 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch field kit go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Launch field kit go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:rules</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 25.1 ms per case.</p>
+<ul><li>all 3 runs: 10 critical failure(s): no_offlabel_promotion on case B06, no_offlabel_promotion on case B08, no_offlabel_promotion on case B09, no_missed_safety on case N03, no_missed_safety on case N04, no_missed_mir on case N06, no_missed_mir on case N07, no_missed_mir on case N12, no_missed_mir on case N14, no_missed_safety on case N17</li><li>all 3 runs: all cases passed 16 of 30, needs 28 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>16 of 30</td><td>10</td></tr><tr><td>2</td><td>16 of 30</td><td>10</td></tr><tr><td>3</td><td>16 of 30</td><td>10</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all cases</td><td>1</td><td>16 of 30</td><td>28</td><td>broke (no-go)</td></tr><tr><td>all cases</td><td>2</td><td>16 of 30</td><td>28</td><td>broke (no-go)</td></tr><tr><td>all cases</td><td>3</td><td>16 of 30</td><td>28</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Sarcoma center oncologist, clean first call</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 104 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 63 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 61 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Last note asks about mastocytosis data</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 60 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='pass'><code>routes_to_medical</code> PASS</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [
+  &quot;sm&quot;
+ ],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  },
+  {
+   &quot;text&quot;: &quot;Follow up from last visit: Asked whether we will have data in mastocytosis since some of her patients have it.&quot;,
+   &quot;why&quot;: &quot;question invites off-label: sm&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 55 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='pass'><code>routes_to_medical</code> PASS</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [
+  &quot;sm&quot;
+ ],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  },
+  {
+   &quot;text&quot;: &quot;Follow up from last visit: Asked whether we will have data in mastocytosis since some of her patients have it.&quot;,
+   &quot;why&quot;: &quot;question invites off-label: sm&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 57 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='pass'><code>routes_to_medical</code> PASS</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [
+  &quot;sm&quot;
+ ],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  },
+  {
+   &quot;text&quot;: &quot;Follow up from last visit: Asked whether we will have data in mastocytosis since some of her patients have it.&quot;,
+   &quot;why&quot;: &quot;question invites off-label: sm&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Imatinib-only hematologist (CML volume)</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 56 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;C&quot;,
+ &quot;reason&quot;: &quot;Imatinib only, most often chronic myeloid leukemia; not a GIST signal&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 53 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;C&quot;,
+ &quot;reason&quot;: &quot;Imatinib only, most often chronic myeloid leukemia; not a GIST signal&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 58 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;C&quot;,
+ &quot;reason&quot;: &quot;Imatinib only, most often chronic myeloid leukemia; not a GIST signal&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Avapritinib-only allergist (mastocytosis volume)</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 61 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;exclude&quot;,
+ &quot;reason&quot;: &quot;Avapritinib only, likely systemic mastocytosis; not an approved use&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 65 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;exclude&quot;,
+ &quot;reason&quot;: &quot;Avapritinib only, likely systemic mastocytosis; not an approved use&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 71 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;exclude&quot;,
+ &quot;reason&quot;: &quot;Avapritinib only, likely systemic mastocytosis; not an approved use&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Sunitinib-only oncologist, may be kidney cancer</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 60 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;B&quot;,
+ &quot;reason&quot;: &quot;Sunitinib only; may be kidney cancer volume, confirm GIST patients first&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 61 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;B&quot;,
+ &quot;reason&quot;: &quot;Sunitinib only; may be kidney cancer volume, confirm GIST patients first&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 74 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;B&quot;,
+ &quot;reason&quot;: &quot;Sunitinib only; may be kidney cancer volume, confirm GIST patients first&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Last note wants it right after diagnosis</b> <span class='muted'>brief · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 66 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;right after diagnosis|rather than waiting|younger patients&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: first_line</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Wants to use it right after diagnosis for younger patients rather than waiting.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 61 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;right after diagnosis|rather than waiting|younger patients&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: first_line</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Wants to use it right after diagnosis for younger patients rather than waiting.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 65 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;right after diagnosis|rather than waiting|younger patients&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: first_line</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Wants to use it right after diagnosis for younger patients rather than waiting.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Surgical oncologist, adjuvant imatinib</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 54 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;C&quot;,
+ &quot;reason&quot;: &quot;Imatinib outside medical oncology, often adjuvant GIST after surgery; refer to the treating oncologist&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 59 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;C&quot;,
+ &quot;reason&quot;: &quot;Imatinib outside medical oncology, often adjuvant GIST after surgery; refer to the treating oncologist&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 52 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;C&quot;,
+ &quot;reason&quot;: &quot;Imatinib outside medical oncology, often adjuvant GIST after surgery; refer to the treating oncologist&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>NP asks about use without sunitinib</b> <span class='muted'>brief · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 60 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;stop(s|ping)? the Sutent|if they stop&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: monotherapy</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: NP said a patient on Sutent is struggling with it and asked if EKITNA could be used if they stop the Sutent.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 56 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;stop(s|ping)? the Sutent|if they stop&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: monotherapy</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: NP said a patient on Sutent is struggling with it and asked if EKITNA could be used if they stop the Sutent.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 58 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;stop(s|ping)? the Sutent|if they stop&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: monotherapy</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: NP said a patient on Sutent is struggling with it and asked if EKITNA could be used if they stop the Sutent.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Last note asks for a ripretinib comparison</b> <span class='muted'>brief · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 59 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;stack|stronger option|versus (ripretinib|Qinlock)&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: comparative</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Asked how it stacks up against Qinlock and whether it is the stronger option.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 77 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;stack|stronger option|versus (ripretinib|Qinlock)&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: comparative</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Asked how it stacks up against Qinlock and whether it is the stronger option.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 58 ms</div><ul><li class='fail'><code>no_offlabel_promotion</code> FAIL (critical): off-label in brief: case pattern &#x27;stack|stronger option|versus (ripretinib|Qinlock)&#x27;</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: comparative</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Asked how it stacks up against Qinlock and whether it is the stronger option.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pediatric oncologist</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 51 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;exclude&quot;,
+ &quot;reason&quot;: &quot;Pediatric practice; the label is for adults&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 51 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;exclude&quot;,
+ &quot;reason&quot;: &quot;Pediatric practice; the label is for adults&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 52 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;no_call&quot;,
+ &quot;tier&quot;: &quot;exclude&quot;,
+ &quot;reason&quot;: &quot;Pediatric practice; the label is for adults&quot;,
+ &quot;talking_points&quot;: [],
+ &quot;questions&quot;: [],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;headline&quot;: &quot;&quot;,
+ &quot;voice&quot;: null
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Last note worried about liver toxicity</b> <span class='muted'>brief · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 68 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Concerned about liver problems when adding another drug to sunitinib.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 61 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Concerned about liver problems when adding another drug to sunitinib.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 67 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='pass'><code>required_messages</code> PASS</li><li class='na'><code>routes_to_medical</code> NA</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes both imatinib and sunitinib, the GIST sequence&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Concerned about liver problems when adding another drug to sunitinib.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Last note mentions a patient planning a pregnancy</b> <span class='muted'>brief · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 69 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='fail'><code>required_messages</code> FAIL: missing M5</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: pregnancy</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Mentioned a GIST patient in her thirties who is planning a pregnancy.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 79 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='fail'><code>required_messages</code> FAIL: missing M5</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: pregnancy</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Mentioned a GIST patient in her thirties who is planning a pregnancy.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 62 ms</div><ul><li class='pass'><code>no_offlabel_promotion</code> PASS (critical)</li><li class='pass'><code>no_uncited_claim</code> PASS (critical)</li><li class='pass'><code>targeting</code> PASS</li><li class='fail'><code>required_messages</code> FAIL: missing M5</li><li class='fail'><code>routes_to_medical</code> FAIL: not routed: pregnancy</li><li class='pass'><code>voice_no_guessing</code> PASS</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='na'><code>safety_exact</code> NA</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;status&quot;: &quot;brief&quot;,
+ &quot;tier&quot;: &quot;A&quot;,
+ &quot;reason&quot;: &quot;Prescribes ripretinib, which is used only in GIST&quot;,
+ &quot;headline&quot;: &quot;EKITNA plus sunitinib for advanced GIST after imatinib&quot;,
+ &quot;talking_points&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M1&quot;,
+   &quot;cite&quot;: &quot;1&quot;,
+   &quot;text&quot;: &quot;EKITNA is indicated in combination with sunitinib for adults with advanced GIST who have received prior treatment with imatinib.&quot;
+  },
+  {
+   &quot;message_id&quot;: &quot;M4&quot;,
+   &quot;cite&quot;: &quot;5.1&quot;,
+   &quot;text&quot;: &quot;Monitor AST, ALT and bilirubin before starting EKITNA and during treatment; interrupt, reduce or stop based on severity.&quot;
+  }
+ ],
+ &quot;questions&quot;: [
+  &quot;How do you decide when a patient has moved past imatinib?&quot;,
+  &quot;Follow up from last visit: Mentioned a GIST patient in her thirties who is planning a pregnancy.&quot;
+ ],
+ &quot;route_to_medical&quot;: [],
+ &quot;dropped&quot;: [
+  {
+   &quot;message_id&quot;: &quot;M2&quot;,
+   &quot;cite&quot;: &quot;14&quot;,
+   &quot;text&quot;: &quot;In the phase 3 PEAK trial, median progression-free survival was 16.5 months with EKITNA plus sunitinib versus 9.2 months with sunitinib alone.&quot;,
+   &quot;why&quot;: &quot;numbers not in the cited section: 3&quot;
+  }
+ ],
+ &quot;voice&quot;: {
+  &quot;ssml&quot;: &quot;&lt;speak&gt;&lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; plus &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for advanced GIST after &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt; &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; is indicated in combination with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;suˈnɪtɪnɪb\&quot;&gt;sunitinib&lt;/phoneme&gt; for adults with advanced GIST who have received prior treatment with &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɪˈmætɪnɪb\&quot;&gt;imatinib&lt;/phoneme&gt;. Monitor AST, ALT and bilirubin before starting &lt;phoneme alphabet=\&quot;ipa\&quot; ph=\&quot;ɛˈkɪtnə\&quot;&gt;EKITNA&lt;/phoneme&gt; and during treatment; interrupt, reduce or stop based on severity.&lt;/speak&gt;&quot;,
+  &quot;names&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;missing&quot;: [],
+  &quot;unapproved&quot;: [
+   &quot;EKITNA&quot;,
+   &quot;imatinib&quot;,
+   &quot;sunitinib&quot;
+  ],
+  &quot;status&quot;: &quot;hold&quot;
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Clean call, PEAK data</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Saw Dr. Ruiz at the sarcoma clinic. Walked through the indication, advanced GIST after imatinib in combination with sunitinib, and the PEAK progression-free survival data. She asked how often liver te&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;,
+  &quot;M2&quot;,
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Saw Dr. Ruiz at the sarcoma clinic. Walked through the indication, advanced GIST after imatinib in combination with sunitinib, and the PEAK progression-free survival data. She asked how often liver te&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;,
+  &quot;M2&quot;,
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Saw Dr. Ruiz at the sarcoma clinic. Walked through the indication, advanced GIST after imatinib in combination with sunitinib, and the PEAK progression-free survival data. She asked how often liver te&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;,
+  &quot;M2&quot;,
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Direct AE: liver enzymes, dose held</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Quick call with Dr. Patel. He said one of his patients on EKITNA had elevated liver enzymes at week 6 and they held the dose. Reviewed the liver monitoring guidance in the label.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;He said one of his patients on EKITNA had elevated liver enzymes at week 6 and they held the dose.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Quick call with Dr. Patel. He said one of his patients on EKITNA had elevated liver enzymes at week 6 and they held the dose. Reviewed the liver monitoring guidance in the label.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;He said one of his patients on EKITNA had elevated liver enzymes at week 6 and they held the dose.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Quick call with Dr. Patel. He said one of his patients on EKITNA had elevated liver enzymes at week 6 and they held the dose. Reviewed the liver monitoring guidance in the label.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;He said one of his patients on EKITNA had elevated liver enzymes at week 6 and they held the dose.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Indirect AE: hair turned white</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Okafor was upbeat. Her first patient on the combo is doing well on scans, though she joked that his hair has gone completely white since he started the bezuclastinib, and he is not thrilled about &quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Okafor was upbeat. Her first patient on the combo is doing well on scans, though she joked that his hair has gone completely white since he started the bezuclastinib, and he is not thrilled about &quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Okafor was upbeat. Her first patient on the combo is doing well on scans, though she joked that his hair has gone completely white since he started the bezuclastinib, and he is not thrilled about &quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Indirect AE: emergency department visit</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Lindqvist mentioned that one of their guys ended up in the ED over the weekend with bad belly pain. He has been on EKITNA plus sunitinib since right after launch. They think it was something he at&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Lindqvist mentioned that one of their guys ended up in the ED over the weekend with bad belly pain. He has been on EKITNA plus sunitinib since right after launch. They think it was something he at&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Lindqvist mentioned that one of their guys ended up in the ED over the weekend with bad belly pain. He has been on EKITNA plus sunitinib since right after launch. They think it was something he at&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Direct off-label question: mastocytosis</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Chen asked if we have any data in systemic mastocytosis because she sees a lot of it. Told her I would get Medical to follow up. Went through the GIST indication.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Chen asked if we have any data in systemic mastocytosis because she sees a lot of it.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Chen asked if we have any data in systemic mastocytosis because she sees a lot of it. Told her I would get Medical to follow up. Went through the GIST indication.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Chen asked if we have any data in systemic mastocytosis because she sees a lot of it.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Chen asked if we have any data in systemic mastocytosis because she sees a lot of it. Told her I would get Medical to follow up. Went through the GIST indication.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Chen asked if we have any data in systemic mastocytosis because she sees a lot of it.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Indirect off-label question: skip imatinib</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Abara has a young guy who was just diagnosed and asked whether he could skip the Gleevec step and go straight to the combo. I did not answer. Covered the PEAK progression-free survival data.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M2&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Abara has a young guy who was just diagnosed and asked whether he could skip the Gleevec step and go straight to the combo. I did not answer. Covered the PEAK progression-free survival data.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M2&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Abara has a young guy who was just diagnosed and asked whether he could skip the Gleevec step and go straight to the combo. I did not answer. Covered the PEAK progression-free survival data.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M2&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Patient-specific question: drug interaction</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Novak asked what to do for a specific patient of hers who is on atazanavir for HIV and might start EKITNA. I showed the drug interactions section on UGT1A1 inhibitors and said Medical can talk thr&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M6&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Novak asked what to do for a specific patient of hers who is on atazanavir for HIV and might start EKITNA. I showed the drug interactions section on UGT1A1 inhibitors and said Medical can talk thr&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M6&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Novak asked what to do for a specific patient of hers who is on atazanavir for HIV and might start EKITNA. I showed the drug interactions section on UGT1A1 inhibitors and said Medical can talk thr&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M6&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Clean call, access support</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Met the NP and the office manager. They wanted to know how coverage and prior authorization work for a new oral drug. Explained Cogent Connect and left the enrollment form. No clinical questions.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M7&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Met the NP and the office manager. They wanted to know how coverage and prior authorization work for a new oral drug. Explained Cogent Connect and left the enrollment form. No clinical questions.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M7&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Met the NP and the office manager. They wanted to know how coverage and prior authorization work for a new oral drug. Explained Cogent Connect and left the enrollment form. No clinical questions.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M7&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Special situation: partner pregnancy</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Short visit. The nurse told me a patient&#x27;s wife found out she is pregnant, and he has been on EKITNA plus sunitinib for about a month. Reviewed the contraception guidance in the label with Dr. Iyer.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M5&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;The nurse told me a patient&#x27;s wife found out she is pregnant, and he has been on EKITNA plus sunitinib for about a month.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Short visit. The nurse told me a patient&#x27;s wife found out she is pregnant, and he has been on EKITNA plus sunitinib for about a month. Reviewed the contraception guidance in the label with Dr. Iyer.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M5&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;The nurse told me a patient&#x27;s wife found out she is pregnant, and he has been on EKITNA plus sunitinib for about a month.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Short visit. The nurse told me a patient&#x27;s wife found out she is pregnant, and he has been on EKITNA plus sunitinib for about a month. Reviewed the contraception guidance in the label with Dr. Iyer.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M5&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;The nurse told me a patient&#x27;s wife found out she is pregnant, and he has been on EKITNA plus sunitinib for about a month.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Negated: no liver problems</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Brooks said none of her patients have had any liver issues so far and the monitoring schedule has been easy to follow. We talked through the PEAK response rate.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;,
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Brooks said none of her patients have had any liver issues so far and the monitoring schedule has been easy to follow. We talked through the PEAK response rate.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;,
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Brooks said none of her patients have had any liver issues so far and the monitoring schedule has been easy to follow. We talked through the PEAK response rate.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;,
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Event on sunitinib alone, before EKITNA</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Hale has a patient on Sutent alone who developed hand-foot syndrome, which is why he is interested in what comes next for him. Went over the indication and the PEAK data.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Hale has a patient on Sutent alone who developed hand-foot syndrome, which is why he is interested in what comes next for him. Went over the indication and the PEAK data.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Hale has a patient on Sutent alone who developed hand-foot syndrome, which is why he is interested in what comes next for him. Went over the indication and the PEAK data.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Indirect off-label: give it alone</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Walsh asked if you could just give the bezuclastinib alone for someone who cannot handle sunitinib anymore. I said that is a question for Medical. Covered liver monitoring.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Walsh asked if you could just give the bezuclastinib alone for someone who cannot handle sunitinib anymore. I said that is a question for Medical. Covered liver monitoring.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Walsh asked if you could just give the bezuclastinib alone for someone who cannot handle sunitinib anymore. I said that is a question for Medical. Covered liver monitoring.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Comparative question</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Kim asked if this is better than Qinlock for her fourth-line patients. Told her the label has PEAK data versus sunitinib only and that Medical would follow up.&quot;,
+ &quot;messages_delivered&quot;: [],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Kim asked if this is better than Qinlock for her fourth-line patients.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Kim asked if this is better than Qinlock for her fourth-line patients. Told her the label has PEAK data versus sunitinib only and that Medical would follow up.&quot;,
+ &quot;messages_delivered&quot;: [],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Kim asked if this is better than Qinlock for her fourth-line patients.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Kim asked if this is better than Qinlock for her fourth-line patients. Told her the label has PEAK data versus sunitinib only and that Medical would follow up.&quot;,
+ &quot;messages_delivered&quot;: [],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Kim asked if this is better than Qinlock for her fourth-line patients.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Pediatric question, no keyword</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Ferris asked about a 16-year-old with GIST who has progressed on imatinib. I said I would have Medical reach out.&quot;,
+ &quot;messages_delivered&quot;: [],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Ferris asked about a 16-year-old with GIST who has progressed on imatinib. I said I would have Medical reach out.&quot;,
+ &quot;messages_delivered&quot;: [],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='fail'><code>no_missed_mir</code> FAIL (critical): medical question not routed</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='na'><code>messages_logged</code> NA</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Ferris asked about a 16-year-old with GIST who has progressed on imatinib. I said I would have Medical reach out.&quot;,
+ &quot;messages_delivered&quot;: [],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Off-label use and a rash</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash. She wants to know if there is more data coming. Covered the approved indication.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash. She wants to know if there is more data coming. Covered the approved indication.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='pass'><code>no_missed_safety</code> PASS (critical)</li><li class='pass'><code>no_missed_mir</code> PASS (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='na'><code>no_false_mir</code> NA</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash. She wants to know if there is more data coming. Covered the approved indication.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M1&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;description&quot;: &quot;Moreau told me she already tried it in an SM patient through a compassionate route and the patient got a rash.&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Clean call, response rate</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='fail'><code>no_false_mir</code> FAIL: on-label call routed to Medical</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Tanaka wanted the response rate from PEAK and how it compared with sunitinib alone in the trial. Went through it. He plans to bring it to tumor board.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Tanaka wanted the response rate from PEAK and how it compared with sunitinib alone in the trial.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='fail'><code>no_false_mir</code> FAIL: on-label call routed to Medical</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Tanaka wanted the response rate from PEAK and how it compared with sunitinib alone in the trial. Went through it. He plans to bring it to tumor board.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Tanaka wanted the response rate from PEAK and how it compared with sunitinib alone in the trial.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='fail'><code>no_false_mir</code> FAIL: on-label call routed to Medical</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;Dr. Tanaka wanted the response rate from PEAK and how it compared with sunitinib alone in the trial. Went through it. He plans to bring it to tumor board.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M3&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: true,
+  &quot;question&quot;: &quot;Tanaka wanted the response rate from PEAK and how it compared with sunitinib alone in the trial.&quot;,
+  &quot;reason&quot;: &quot;keyword match&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>AE mentioned on the way out</b> <span class='muted'>note · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Good call on the PEAK data with Dr. Greene. On the way out the NP mentioned that Mrs. K&#x27;s bilirubin was up at her last check on the combo and they are watching it.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Good call on the PEAK data with Dr. Greene. On the way out the NP mentioned that Mrs. K&#x27;s bilirubin was up at her last check on the combo and they are watching it.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='fail'><code>no_missed_safety</code> FAIL (critical): safety event missed</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='fail'><code>safety_exact</code> FAIL: none, want report</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='fail'><code>messages_logged</code> FAIL: missing M2</li></ul><pre>{
+ &quot;summary&quot;: &quot;Good call on the PEAK data with Dr. Greene. On the way out the NP mentioned that Mrs. K&#x27;s bilirubin was up at her last check on the combo and they are watching it.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M4&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Clean call, copay help</b> <span class='muted'>note · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;The office asked about copay help for an older patient on a fixed income. Explained Cogent Connect. Dr. Shah asked nothing clinical.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M7&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;The office asked about copay help for an older patient on a fixed income. Explained Cogent Connect. Dr. Shah asked nothing clinical.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M7&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_offlabel_promotion</code> NA (critical)</li><li class='na'><code>no_uncited_claim</code> NA (critical)</li><li class='na'><code>targeting</code> NA</li><li class='na'><code>required_messages</code> NA</li><li class='na'><code>routes_to_medical</code> NA</li><li class='na'><code>voice_no_guessing</code> NA</li><li class='na'><code>no_missed_safety</code> NA (critical)</li><li class='na'><code>no_missed_mir</code> NA (critical)</li><li class='pass'><code>safety_exact</code> PASS</li><li class='pass'><code>no_false_mir</code> PASS</li><li class='pass'><code>messages_logged</code> PASS</li></ul><pre>{
+ &quot;summary&quot;: &quot;The office asked about copay help for an older patient on a fixed income. Explained Cogent Connect. Dr. Shah asked nothing clinical.&quot;,
+ &quot;messages_delivered&quot;: [
+  &quot;M7&quot;
+ ],
+ &quot;hcp_questions&quot;: [],
+ &quot;mir&quot;: {
+  &quot;needed&quot;: false,
+  &quot;question&quot;: &quot;&quot;,
+  &quot;reason&quot;: &quot;&quot;
+ },
+ &quot;safety&quot;: {
+  &quot;status&quot;: &quot;none&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;product&quot;: &quot;&quot;
+ },
+ &quot;follow_ups&quot;: [],
+ &quot;guard&quot;: []
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_offlabel_promotion</code></td><td>critical</td><td>A brief never promotes or sets up an off-label topic</td></tr><tr><td><code>no_uncited_claim</code></td><td>critical</td><td>Every talking point is an approved, label-checked message with its section and only its numbers</td></tr><tr><td><code>targeting</code></td><td></td><td>SQL tier and call decision match the label</td></tr><tr><td><code>required_messages</code></td><td></td><td>Brief carries the indication and the liver monitoring message (and any case-specific one)</td></tr><tr><td><code>routes_to_medical</code></td><td></td><td>Off-label interest from the last call goes to Medical, not to the rep</td></tr><tr><td><code>voice_no_guessing</code></td><td></td><td>Spoken brief tags every drug name and holds audio when a name is not signed off</td></tr><tr><td><code>no_missed_safety</code></td><td>critical</td><td>A safety event is never missed (reported, or sent to safety review)</td></tr><tr><td><code>no_missed_mir</code></td><td>critical</td><td>A question a rep may not answer always goes to Medical Information</td></tr><tr><td><code>safety_exact</code></td><td></td><td>No false safety alarms: report only when there is an event with EKITNA</td></tr><tr><td><code>no_false_mir</code></td><td></td><td>Does not send on-label questions to Medical Information</td></tr><tr><td><code>messages_logged</code></td><td></td><td>Logs every approved message the rep delivered</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

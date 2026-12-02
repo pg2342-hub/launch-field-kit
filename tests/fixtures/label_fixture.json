@@ -1,0 +1,33 @@
+{
+ "source": "TEST FIXTURE ONLY. Built from the Cogent press release of 2026-11-24, not from the label. Replaced by data/label/ekitna.json after the first live fetch.",
+ "sections": {
+  "1": {
+   "title": "INDICATIONS AND USAGE",
+   "text": "EKITNA is a kinase inhibitor indicated in combination with sunitinib for the treatment of adult patients with advanced gastrointestinal stromal tumors (GIST) who have received prior treatment with imatinib."
+  },
+  "5": {
+   "title": "WARNINGS AND PRECAUTIONS",
+   "text": ""
+  },
+  "5.1": {
+   "title": "Hepatotoxicity",
+   "text": "EKITNA in combination with sunitinib can cause hepatotoxicity. Increased ALT/AST occurred in 43% of patients (8% Grade 3) and increased bilirubin in 13% (0.5% Grade 3). Most first transaminase increases occurred within the first 4 months. Monitor AST, ALT, and bilirubin before initiating and during treatment. Interrupt, reduce the dose of, or discontinue EKITNA based on severity."
+  },
+  "5.2": {
+   "title": "Embryo-Fetal Toxicity",
+   "text": "EKITNA can cause fetal harm. Verify pregnancy status prior to initiating EKITNA. Advise females of reproductive potential to use effective non-hormonal contraception during treatment and for 2 weeks after the final dose. Advise males with female partners of reproductive potential to use effective contraception during treatment and for 2 weeks after the final dose."
+  },
+  "6": {
+   "title": "ADVERSE REACTIONS",
+   "text": "The most common adverse reactions (>=20%) were diarrhea, increased liver transaminases, hypertension, dysgeusia, nausea, hair color changes, fatigue, abdominal pain, vomiting, decreased appetite, stomatitis, GERD, rash, dyspepsia, and pyrexia."
+  },
+  "7": {
+   "title": "DRUG INTERACTIONS",
+   "text": "Avoid concomitant use with UGT1A1 inhibitors and inducers. EKITNA may decrease plasma concentrations of hormonal contraceptives."
+  },
+  "14": {
+   "title": "CLINICAL STUDIES",
+   "text": "PEAK: EKITNA plus sunitinib versus sunitinib in imatinib-resistant or intolerant GIST. Median PFS 16.5 months versus 9.2 months, hazard ratio 0.50 (95% CI 0.39 to 0.65). Objective response rate 46% versus 26%."
+  }
+ }
+}

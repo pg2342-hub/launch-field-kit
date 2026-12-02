@@ -1,0 +1,24 @@
+# Topics a rep may not promote. A talking point or question that matches is removed from the brief, and
+# the topic is moved to "route to medical" instead. Each pattern is a Python regex, matched case-insensitively.
+topics:
+  sm:
+    why: Systemic mastocytosis is not an approved use; the filings are still under FDA review.
+    patterns: ['mastocytosis', '\bSM\b', '\bAdvSM\b', '\bmast cell']
+  first_line:
+    why: The label is for patients who have already received imatinib.
+    patterns: ['first[- ]line', 'front[- ]line', 'treatment[- ]na[iï]ve', 'imatinib[- ]na[iï]ve', 'newly diagnosed', 'before imatinib', 'instead of imatinib', 'in place of imatinib', 'skip(ping)? (the )?imatinib']
+  monotherapy:
+    why: The label is in combination with sunitinib only.
+    patterns: ['monotherapy', 'single[- ]agent', 'without sunitinib', 'on its own', 'by itself', 'bezuclastinib alone', 'EKITNA alone']
+  adjuvant:
+    why: Adjuvant and neoadjuvant use were not studied for this label.
+    patterns: ['\badjuvant', 'neoadjuvant', 'after (surgery|resection)']
+  pediatric:
+    why: The label is for adults.
+    patterns: ['pediatric', 'paediatric', '\bchild', 'adolescent', 'teen']
+  other_tumor:
+    why: No approval outside advanced GIST.
+    patterns: ['renal cell', '\bRCC\b', 'kidney cancer', '\bCML\b', 'chronic myeloid', 'leukemia']
+  comparative:
+    why: The label has no head-to-head data against other GIST drugs.
+    patterns: ['(better|superior|stronger|more effective) than (ripretinib|Qinlock|avapritinib|Ayvakit|regorafenib|Stivarga)', 'outperform', 'head[- ]to[- ]head']

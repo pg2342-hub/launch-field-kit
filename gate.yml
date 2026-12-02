@@ -1,0 +1,5 @@
+name: Launch field kit go-live gate
+max_critical_failures: 0
+rules:
+  - name: all cases
+    min_pass: 28
