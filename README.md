@@ -39,3 +39,13 @@ The label, the Part D pull and the Claude runs need hosts the build container ca
 ## Data note
 
 Prescriber counts are public CMS data; CMS hides any prescriber-drug pair under 11 claims. The label is the manufacturer's public prescribing information. All 30 eval HCPs, practices, patients and call notes are invented. The message bank and the pronunciations are drafts for medical, legal and regulatory review, not approved copy.
+
+## What changed after the first live run
+
+The first three Claude runs had no critical errors but passed 24 to 26 of 30 cases, so the gate said NO-GO. Three fixes followed, all in this repo's history:
+
+- The guardrail's keyword list for Medical Information requests matched "compared with", so an on-label question about PEAK's own comparator arm was routed to Medical. The pattern was removed; off-label terms stay.
+- When a last call note raised a topic an approved message covers (a patient planning a pregnancy), Claude routed it to Medical but left the matching message out of the brief. The prompt now asks for both.
+- Three call-note labels expected a message the rep did not actually deliver (N10, N13, N17). They were relabeled.
+
+After the fixes the gate is GO: 30, 30 and 29 of 30 cases on the three runs, with no critical errors. The keyword baseline stays NO-GO with 10 critical errors.
